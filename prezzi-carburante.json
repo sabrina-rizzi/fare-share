@@ -1,629 +1,629 @@
 {
-  "aggiornatoIl": "2026-12-19T12:39:13+00:00",
-  "benzina": 1.872,
+  "aggiornatoIl": "2026-12-20T12:45:03+00:00",
+  "benzina": 1.871,
   "campioni": {
-    "benzina": 20271,
-    "diesel": 20240,
+    "benzina": 20265,
+    "diesel": 20235,
     "metano": 1574
   },
-  "dataEstrazione": "2026-12-18",
-  "diesel": 2.135,
+  "dataEstrazione": "2026-12-19",
+  "diesel": 2.132,
   "fonte": "Osservatorio Prezzi Carburanti - MIMIT",
-  "metano": 2.15,
+  "metano": 2.149,
   "province": {
     "AG": {
-      "benzina": 1.895,
+      "benzina": 1.893,
       "campioni": {
         "benzina": 120,
         "diesel": 120,
         "metano": 1
       },
-      "diesel": 2.155,
+      "diesel": 2.151,
       "metano": null,
       "nome": "Agrigento"
     },
     "AL": {
-      "benzina": 1.859,
+      "benzina": 1.857,
       "campioni": {
-        "benzina": 204,
-        "diesel": 207,
+        "benzina": 203,
+        "diesel": 206,
         "metano": 12
       },
-      "diesel": 2.127,
+      "diesel": 2.123,
       "metano": 2.221,
       "nome": "Alessandria"
     },
     "AN": {
-      "benzina": 1.871,
+      "benzina": 1.869,
       "campioni": {
         "benzina": 213,
         "diesel": 212,
         "metano": 32
       },
-      "diesel": 2.133,
+      "diesel": 2.131,
       "metano": 2.15,
       "nome": "Ancona"
     },
     "AO": {
-      "benzina": 1.886,
+      "benzina": 1.883,
       "campioni": {
         "benzina": 70,
         "diesel": 67,
         "metano": 1
       },
-      "diesel": 2.155,
+      "diesel": 2.152,
       "metano": null,
       "nome": "Aosta"
     },
     "AP": {
-      "benzina": 1.88,
+      "benzina": 1.878,
       "campioni": {
-        "benzina": 85,
-        "diesel": 85,
+        "benzina": 86,
+        "diesel": 86,
         "metano": 13
       },
-      "diesel": 2.143,
+      "diesel": 2.139,
       "metano": 2.119,
       "nome": "Ascoli Piceno"
     },
     "AQ": {
-      "benzina": 1.889,
+      "benzina": 1.887,
       "campioni": {
         "benzina": 134,
         "diesel": 137,
         "metano": 12
       },
-      "diesel": 2.146,
-      "metano": 2.141,
+      "diesel": 2.143,
+      "metano": 2.157,
       "nome": "L'Aquila"
     },
     "AR": {
-      "benzina": 1.882,
+      "benzina": 1.88,
       "campioni": {
         "benzina": 145,
         "diesel": 145,
         "metano": 25
       },
-      "diesel": 2.144,
-      "metano": 2.211,
+      "diesel": 2.14,
+      "metano": 2.205,
       "nome": "Arezzo"
     },
     "AT": {
-      "benzina": 1.849,
+      "benzina": 1.847,
       "campioni": {
-        "benzina": 112,
-        "diesel": 112,
+        "benzina": 111,
+        "diesel": 111,
         "metano": 7
       },
-      "diesel": 2.119,
+      "diesel": 2.114,
       "metano": 2.022,
       "nome": "Asti"
     },
     "AV": {
-      "benzina": 1.89,
+      "benzina": 1.889,
       "campioni": {
         "benzina": 183,
         "diesel": 185,
         "metano": 9
       },
-      "diesel": 2.136,
+      "diesel": 2.132,
       "metano": 2.156,
       "nome": "Avellino"
     },
     "BA": {
-      "benzina": 1.872,
+      "benzina": 1.87,
       "campioni": {
-        "benzina": 365,
-        "diesel": 368,
+        "benzina": 364,
+        "diesel": 367,
         "metano": 52
       },
-      "diesel": 2.128,
-      "metano": 2.15,
+      "diesel": 2.125,
+      "metano": 2.143,
       "nome": "Bari"
     },
     "BG": {
-      "benzina": 1.86,
+      "benzina": 1.859,
       "campioni": {
         "benzina": 315,
         "diesel": 307,
-        "metano": 31
+        "metano": 30
       },
-      "diesel": 2.127,
-      "metano": 2.059,
+      "diesel": 2.123,
+      "metano": 2.061,
       "nome": "Bergamo"
     },
     "BI": {
-      "benzina": 1.866,
+      "benzina": 1.864,
       "campioni": {
         "benzina": 69,
         "diesel": 69,
         "metano": 3
       },
-      "diesel": 2.131,
+      "diesel": 2.128,
       "metano": null,
       "nome": "Biella"
     },
     "BL": {
-      "benzina": 1.87,
+      "benzina": 1.869,
       "campioni": {
         "benzina": 96,
         "diesel": 87,
         "metano": 6
       },
-      "diesel": 2.137,
+      "diesel": 2.134,
       "metano": 2.857,
       "nome": "Belluno"
     },
     "BN": {
-      "benzina": 1.886,
+      "benzina": 1.885,
       "campioni": {
         "benzina": 133,
         "diesel": 132,
         "metano": 11
       },
-      "diesel": 2.134,
+      "diesel": 2.132,
       "metano": 2.172,
       "nome": "Benevento"
     },
     "BO": {
-      "benzina": 1.862,
+      "benzina": 1.86,
       "campioni": {
         "benzina": 323,
         "diesel": 324,
         "metano": 50
       },
-      "diesel": 2.133,
+      "diesel": 2.129,
       "metano": 2.105,
       "nome": "Bologna"
     },
     "BR": {
-      "benzina": 1.884,
+      "benzina": 1.882,
       "campioni": {
-        "benzina": 161,
-        "diesel": 161,
+        "benzina": 162,
+        "diesel": 162,
         "metano": 10
       },
-      "diesel": 2.121,
+      "diesel": 2.119,
       "metano": 2.132,
       "nome": "Brindisi"
     },
     "BS": {
-      "benzina": 1.868,
+      "benzina": 1.865,
       "campioni": {
-        "benzina": 478,
-        "diesel": 473,
+        "benzina": 476,
+        "diesel": 471,
         "metano": 35
       },
-      "diesel": 2.133,
-      "metano": 2.117,
+      "diesel": 2.129,
+      "metano": 2.122,
       "nome": "Brescia"
     },
     "BT": {
-      "benzina": 1.848,
+      "benzina": 1.847,
       "campioni": {
         "benzina": 93,
         "diesel": 95,
         "metano": 6
       },
-      "diesel": 2.104,
+      "diesel": 2.099,
       "metano": 2.061,
       "nome": "Barletta-Andria-Trani"
     },
     "BZ": {
-      "benzina": 1.89,
+      "benzina": 1.889,
       "campioni": {
         "benzina": 154,
         "diesel": 154,
         "metano": 9
       },
-      "diesel": 2.154,
+      "diesel": 2.151,
       "metano": 2.295,
       "nome": "Bolzano"
     },
     "CA": {
-      "benzina": 1.861,
+      "benzina": 1.86,
       "campioni": {
         "benzina": 127,
         "diesel": 127,
         "metano": 0
       },
-      "diesel": 2.124,
+      "diesel": 2.122,
       "metano": null,
       "nome": "Cagliari"
     },
     "CB": {
-      "benzina": 1.89,
+      "benzina": 1.889,
       "campioni": {
-        "benzina": 98,
-        "diesel": 100,
+        "benzina": 99,
+        "diesel": 101,
         "metano": 7
       },
-      "diesel": 2.157,
-      "metano": 2.017,
+      "diesel": 2.155,
+      "metano": 2.114,
       "nome": "Campobasso"
     },
     "CE": {
-      "benzina": 1.864,
+      "benzina": 1.861,
       "campioni": {
-        "benzina": 309,
-        "diesel": 310,
+        "benzina": 307,
+        "diesel": 308,
         "metano": 31
       },
-      "diesel": 2.114,
-      "metano": 2.052,
+      "diesel": 2.111,
+      "metano": 2.047,
       "nome": "Caserta"
     },
     "CH": {
-      "benzina": 1.885,
+      "benzina": 1.883,
       "campioni": {
         "benzina": 179,
         "diesel": 183,
         "metano": 10
       },
-      "diesel": 2.145,
+      "diesel": 2.142,
       "metano": 2.215,
       "nome": "Chieti"
     },
     "CL": {
-      "benzina": 1.878,
+      "benzina": 1.877,
       "campioni": {
         "benzina": 83,
         "diesel": 83,
         "metano": 2
       },
-      "diesel": 2.138,
+      "diesel": 2.135,
       "metano": null,
       "nome": "Caltanissetta"
     },
     "CN": {
-      "benzina": 1.874,
+      "benzina": 1.872,
       "campioni": {
         "benzina": 289,
         "diesel": 293,
         "metano": 6
       },
-      "diesel": 2.141,
+      "diesel": 2.138,
       "metano": 2.037,
       "nome": "Cuneo"
     },
     "CO": {
-      "benzina": 1.855,
+      "benzina": 1.853,
       "campioni": {
         "benzina": 106,
         "diesel": 105,
         "metano": 10
       },
-      "diesel": 2.128,
+      "diesel": 2.123,
       "metano": 2.068,
       "nome": "Como"
     },
     "CR": {
-      "benzina": 1.855,
+      "benzina": 1.854,
       "campioni": {
         "benzina": 137,
         "diesel": 136,
         "metano": 8
       },
-      "diesel": 2.114,
+      "diesel": 2.111,
       "metano": 2.07,
       "nome": "Cremona"
     },
     "CS": {
-      "benzina": 1.881,
+      "benzina": 1.879,
       "campioni": {
-        "benzina": 256,
-        "diesel": 257,
+        "benzina": 257,
+        "diesel": 258,
         "metano": 12
       },
-      "diesel": 2.149,
-      "metano": 2.165,
+      "diesel": 2.145,
+      "metano": 2.179,
       "nome": "Cosenza"
     },
     "CT": {
-      "benzina": 1.865,
+      "benzina": 1.863,
       "campioni": {
         "benzina": 360,
         "diesel": 362,
         "metano": 13
       },
-      "diesel": 2.125,
+      "diesel": 2.122,
       "metano": 2.268,
       "nome": "Catania"
     },
     "CZ": {
-      "benzina": 1.879,
+      "benzina": 1.878,
       "campioni": {
         "benzina": 144,
         "diesel": 144,
         "metano": 4
       },
-      "diesel": 2.148,
+      "diesel": 2.145,
       "metano": null,
       "nome": "Catanzaro"
     },
     "EN": {
-      "benzina": 1.874,
+      "benzina": 1.873,
       "campioni": {
         "benzina": 56,
         "diesel": 56,
         "metano": 1
       },
-      "diesel": 2.129,
+      "diesel": 2.126,
       "metano": null,
       "nome": "Enna"
     },
     "FC": {
-      "benzina": 1.864,
+      "benzina": 1.863,
       "campioni": {
         "benzina": 157,
         "diesel": 158,
         "metano": 24
       },
-      "diesel": 2.13,
+      "diesel": 2.129,
       "metano": 2.11,
       "nome": "Forlì-Cesena"
     },
     "FE": {
-      "benzina": 1.871,
+      "benzina": 1.868,
       "campioni": {
         "benzina": 145,
         "diesel": 144,
         "metano": 28
       },
-      "diesel": 2.139,
-      "metano": 2.089,
+      "diesel": 2.136,
+      "metano": 2.105,
       "nome": "Ferrara"
     },
     "FG": {
-      "benzina": 1.888,
+      "benzina": 1.885,
       "campioni": {
         "benzina": 193,
         "diesel": 204,
         "metano": 13
       },
-      "diesel": 2.143,
+      "diesel": 2.139,
       "metano": 2.092,
       "nome": "Foggia"
     },
     "FI": {
-      "benzina": 1.872,
+      "benzina": 1.87,
       "campioni": {
         "benzina": 285,
         "diesel": 286,
         "metano": 44
       },
-      "diesel": 2.134,
-      "metano": 2.22,
+      "diesel": 2.132,
+      "metano": 2.193,
       "nome": "Firenze"
     },
     "FM": {
-      "benzina": 1.872,
+      "benzina": 1.87,
       "campioni": {
         "benzina": 84,
         "diesel": 86,
         "metano": 19
       },
-      "diesel": 2.145,
+      "diesel": 2.143,
       "metano": 2.25,
       "nome": "Fermo"
     },
     "FR": {
-      "benzina": 1.883,
+      "benzina": 1.88,
       "campioni": {
         "benzina": 233,
         "diesel": 233,
         "metano": 16
       },
-      "diesel": 2.144,
-      "metano": 2.303,
+      "diesel": 2.139,
+      "metano": 2.315,
       "nome": "Frosinone"
     },
     "GE": {
-      "benzina": 1.871,
+      "benzina": 1.87,
       "campioni": {
-        "benzina": 212,
+        "benzina": 211,
         "diesel": 212,
         "metano": 2
       },
-      "diesel": 2.139,
+      "diesel": 2.137,
       "metano": null,
       "nome": "Genova"
     },
     "GO": {
-      "benzina": 1.87,
+      "benzina": 1.869,
       "campioni": {
         "benzina": 41,
         "diesel": 41,
         "metano": 0
       },
-      "diesel": 2.142,
+      "diesel": 2.14,
       "metano": null,
       "nome": "Gorizia"
     },
     "GR": {
-      "benzina": 1.884,
+      "benzina": 1.882,
       "campioni": {
         "benzina": 127,
         "diesel": 127,
         "metano": 9
       },
-      "diesel": 2.133,
-      "metano": 2.108,
+      "diesel": 2.129,
+      "metano": 2.097,
       "nome": "Grosseto"
     },
     "IM": {
-      "benzina": 1.88,
+      "benzina": 1.879,
       "campioni": {
         "benzina": 70,
         "diesel": 72,
         "metano": 1
       },
-      "diesel": 2.147,
+      "diesel": 2.145,
       "metano": null,
       "nome": "Imperia"
     },
     "IS": {
-      "benzina": 1.901,
+      "benzina": 1.899,
       "campioni": {
         "benzina": 40,
         "diesel": 40,
         "metano": 0
       },
-      "diesel": 2.147,
+      "diesel": 2.143,
       "metano": null,
       "nome": "Isernia"
     },
     "KR": {
-      "benzina": 1.885,
+      "benzina": 1.884,
       "campioni": {
         "benzina": 44,
         "diesel": 44,
         "metano": 1
       },
-      "diesel": 2.155,
+      "diesel": 2.153,
       "metano": null,
       "nome": "Crotone"
     },
     "LC": {
-      "benzina": 1.855,
+      "benzina": 1.853,
       "campioni": {
         "benzina": 85,
         "diesel": 85,
         "metano": 1
       },
-      "diesel": 2.121,
+      "diesel": 2.118,
       "metano": null,
       "nome": "Lecco"
     },
     "LE": {
-      "benzina": 1.885,
+      "benzina": 1.883,
       "campioni": {
         "benzina": 384,
         "diesel": 384,
         "metano": 19
       },
-      "diesel": 2.142,
-      "metano": 2.062,
+      "diesel": 2.136,
+      "metano": 2.061,
       "nome": "Lecce"
     },
     "LI": {
-      "benzina": 1.89,
+      "benzina": 1.888,
       "campioni": {
-        "benzina": 141,
-        "diesel": 141,
+        "benzina": 142,
+        "diesel": 142,
         "metano": 12
       },
-      "diesel": 2.146,
+      "diesel": 2.143,
       "metano": 2.218,
       "nome": "Livorno"
     },
     "LO": {
-      "benzina": 1.854,
+      "benzina": 1.853,
       "campioni": {
         "benzina": 69,
         "diesel": 69,
         "metano": 12
       },
-      "diesel": 2.125,
+      "diesel": 2.123,
       "metano": 2.115,
       "nome": "Lodi"
     },
     "LT": {
-      "benzina": 1.875,
+      "benzina": 1.873,
       "campioni": {
         "benzina": 240,
         "diesel": 239,
         "metano": 17
       },
-      "diesel": 2.139,
+      "diesel": 2.136,
       "metano": 2.212,
       "nome": "Latina"
     },
     "LU": {
-      "benzina": 1.875,
+      "benzina": 1.872,
       "campioni": {
         "benzina": 178,
         "diesel": 178,
         "metano": 12
       },
-      "diesel": 2.138,
-      "metano": 2.187,
+      "diesel": 2.135,
+      "metano": 2.179,
       "nome": "Lucca"
     },
     "MB": {
-      "benzina": 1.848,
+      "benzina": 1.845,
       "campioni": {
         "benzina": 196,
         "diesel": 195,
         "metano": 10
       },
-      "diesel": 2.119,
+      "diesel": 2.116,
       "metano": 2.022,
       "nome": "Monza e della Brianza"
     },
     "MC": {
-      "benzina": 1.874,
+      "benzina": 1.873,
       "campioni": {
         "benzina": 152,
         "diesel": 151,
         "metano": 29
       },
-      "diesel": 2.136,
+      "diesel": 2.134,
       "metano": 2.061,
       "nome": "Macerata"
     },
     "ME": {
-      "benzina": 1.896,
+      "benzina": 1.895,
       "campioni": {
         "benzina": 196,
         "diesel": 196,
         "metano": 6
       },
-      "diesel": 2.154,
-      "metano": 2.144,
+      "diesel": 2.153,
+      "metano": 2.127,
       "nome": "Messina"
     },
     "MI": {
-      "benzina": 1.863,
+      "benzina": 1.861,
       "campioni": {
         "benzina": 652,
         "diesel": 641,
         "metano": 44
       },
-      "diesel": 2.131,
-      "metano": 2.155,
+      "diesel": 2.129,
+      "metano": 2.157,
       "nome": "Milano"
     },
     "MN": {
-      "benzina": 1.863,
+      "benzina": 1.861,
       "campioni": {
         "benzina": 174,
         "diesel": 172,
         "metano": 16
       },
-      "diesel": 2.136,
-      "metano": 2.042,
+      "diesel": 2.132,
+      "metano": 2.047,
       "nome": "Mantova"
     },
     "MO": {
-      "benzina": 1.867,
+      "benzina": 1.865,
       "campioni": {
-        "benzina": 260,
-        "diesel": 258,
+        "benzina": 261,
+        "diesel": 259,
         "metano": 37
       },
-      "diesel": 2.134,
-      "metano": 2.248,
+      "diesel": 2.131,
+      "metano": 2.245,
       "nome": "Modena"
     },
     "MS": {
-      "benzina": 1.88,
+      "benzina": 1.878,
       "campioni": {
         "benzina": 70,
         "diesel": 71,
         "metano": 4
       },
-      "diesel": 2.147,
+      "diesel": 2.144,
       "metano": null,
       "nome": "Massa-Carrara"
     },
@@ -634,309 +634,309 @@
         "diesel": 75,
         "metano": 3
       },
-      "diesel": 2.135,
+      "diesel": 2.134,
       "metano": null,
       "nome": "Matera"
     },
     "NA": {
-      "benzina": 1.854,
+      "benzina": 1.852,
       "campioni": {
         "benzina": 666,
         "diesel": 669,
         "metano": 55
       },
-      "diesel": 2.108,
-      "metano": 2.043,
+      "diesel": 2.104,
+      "metano": 2.041,
       "nome": "Napoli"
     },
     "NO": {
-      "benzina": 1.868,
+      "benzina": 1.864,
       "campioni": {
         "benzina": 138,
         "diesel": 137,
         "metano": 8
       },
-      "diesel": 2.135,
+      "diesel": 2.131,
       "metano": 2.054,
       "nome": "Novara"
     },
     "NU": {
-      "benzina": 1.907,
+      "benzina": 1.904,
       "campioni": {
         "benzina": 86,
         "diesel": 86,
         "metano": 0
       },
-      "diesel": 2.172,
+      "diesel": 2.168,
       "metano": null,
       "nome": "Nuoro"
     },
     "OR": {
-      "benzina": 1.879,
+      "benzina": 1.878,
       "campioni": {
         "benzina": 66,
         "diesel": 65,
         "metano": 0
       },
-      "diesel": 2.14,
+      "diesel": 2.139,
       "metano": null,
       "nome": "Oristano"
     },
     "PA": {
-      "benzina": 1.873,
+      "benzina": 1.869,
       "campioni": {
         "benzina": 323,
         "diesel": 325,
         "metano": 12
       },
-      "diesel": 2.137,
+      "diesel": 2.133,
       "metano": 2.424,
       "nome": "Palermo"
     },
     "PC": {
-      "benzina": 1.866,
+      "benzina": 1.864,
       "campioni": {
         "benzina": 132,
         "diesel": 132,
         "metano": 14
       },
-      "diesel": 2.129,
-      "metano": 2.095,
+      "diesel": 2.126,
+      "metano": 2.107,
       "nome": "Piacenza"
     },
     "PD": {
-      "benzina": 1.85,
+      "benzina": 1.849,
       "campioni": {
         "benzina": 325,
         "diesel": 322,
         "metano": 40
       },
-      "diesel": 2.121,
-      "metano": 2.221,
+      "diesel": 2.119,
+      "metano": 2.218,
       "nome": "Padova"
     },
     "PE": {
-      "benzina": 1.867,
+      "benzina": 1.865,
       "campioni": {
         "benzina": 117,
         "diesel": 117,
         "metano": 8
       },
-      "diesel": 2.137,
+      "diesel": 2.134,
       "metano": 2.081,
       "nome": "Pescara"
     },
     "PG": {
-      "benzina": 1.885,
+      "benzina": 1.883,
       "campioni": {
         "benzina": 301,
         "diesel": 299,
         "metano": 40
       },
-      "diesel": 2.143,
+      "diesel": 2.141,
       "metano": 2.179,
       "nome": "Perugia"
     },
     "PI": {
-      "benzina": 1.871,
+      "benzina": 1.868,
       "campioni": {
-        "benzina": 190,
-        "diesel": 192,
+        "benzina": 189,
+        "diesel": 191,
         "metano": 29
       },
-      "diesel": 2.133,
+      "diesel": 2.128,
       "metano": 2.172,
       "nome": "Pisa"
     },
     "PN": {
-      "benzina": 1.881,
+      "benzina": 1.879,
       "campioni": {
         "benzina": 120,
         "diesel": 119,
         "metano": 5
       },
-      "diesel": 2.145,
+      "diesel": 2.141,
       "metano": 2.259,
       "nome": "Pordenone"
     },
     "PO": {
-      "benzina": 1.879,
+      "benzina": 1.877,
       "campioni": {
         "benzina": 69,
         "diesel": 69,
         "metano": 5
       },
-      "diesel": 2.141,
+      "diesel": 2.14,
       "metano": 2.214,
       "nome": "Prato"
     },
     "PR": {
-      "benzina": 1.883,
+      "benzina": 1.882,
       "campioni": {
         "benzina": 183,
         "diesel": 183,
         "metano": 23
       },
-      "diesel": 2.15,
-      "metano": 2.2,
+      "diesel": 2.147,
+      "metano": 2.195,
       "nome": "Parma"
     },
     "PT": {
-      "benzina": 1.874,
+      "benzina": 1.872,
       "campioni": {
         "benzina": 102,
         "diesel": 102,
         "metano": 11
       },
-      "diesel": 2.134,
+      "diesel": 2.131,
       "metano": 2.275,
       "nome": "Pistoia"
     },
     "PU": {
-      "benzina": 1.872,
+      "benzina": 1.869,
       "campioni": {
         "benzina": 144,
         "diesel": 146,
         "metano": 19
       },
-      "diesel": 2.136,
+      "diesel": 2.132,
       "metano": 2.259,
       "nome": "Pesaro e Urbino"
     },
     "PV": {
-      "benzina": 1.869,
+      "benzina": 1.867,
       "campioni": {
         "benzina": 186,
         "diesel": 186,
         "metano": 17
       },
-      "diesel": 2.133,
+      "diesel": 2.129,
       "metano": 2.08,
       "nome": "Pavia"
     },
     "PZ": {
-      "benzina": 1.905,
+      "benzina": 1.904,
       "campioni": {
         "benzina": 142,
         "diesel": 144,
         "metano": 13
       },
-      "diesel": 2.148,
+      "diesel": 2.144,
       "metano": 2.111,
       "nome": "Potenza"
     },
     "RA": {
-      "benzina": 1.862,
+      "benzina": 1.859,
       "campioni": {
         "benzina": 145,
         "diesel": 146,
         "metano": 21
       },
-      "diesel": 2.13,
-      "metano": 2.149,
+      "diesel": 2.126,
+      "metano": 2.148,
       "nome": "Ravenna"
     },
     "RC": {
-      "benzina": 1.883,
+      "benzina": 1.881,
       "campioni": {
         "benzina": 182,
         "diesel": 182,
         "metano": 5
       },
-      "diesel": 2.146,
-      "metano": 2.072,
+      "diesel": 2.144,
+      "metano": 2.098,
       "nome": "Reggio Calabria"
     },
     "RE": {
-      "benzina": 1.87,
+      "benzina": 1.869,
       "campioni": {
         "benzina": 188,
         "diesel": 186,
         "metano": 29
       },
-      "diesel": 2.138,
-      "metano": 2.259,
+      "diesel": 2.135,
+      "metano": 2.248,
       "nome": "Reggio Emilia"
     },
     "RG": {
-      "benzina": 1.877,
+      "benzina": 1.874,
       "campioni": {
         "benzina": 150,
         "diesel": 150,
         "metano": 7
       },
-      "diesel": 2.142,
+      "diesel": 2.137,
       "metano": 2.199,
       "nome": "Ragusa"
     },
     "RI": {
-      "benzina": 1.895,
+      "benzina": 1.894,
       "campioni": {
         "benzina": 79,
         "diesel": 79,
         "metano": 4
       },
-      "diesel": 2.158,
+      "diesel": 2.155,
       "metano": null,
       "nome": "Rieti"
     },
     "RM": {
-      "benzina": 1.873,
+      "benzina": 1.871,
       "campioni": {
-        "benzina": 1156,
-        "diesel": 1152,
+        "benzina": 1154,
+        "diesel": 1150,
         "metano": 58
       },
-      "diesel": 2.134,
-      "metano": 2.208,
+      "diesel": 2.131,
+      "metano": 2.205,
       "nome": "Roma"
     },
     "RN": {
-      "benzina": 1.871,
+      "benzina": 1.868,
       "campioni": {
         "benzina": 124,
         "diesel": 123,
         "metano": 22
       },
-      "diesel": 2.144,
-      "metano": 2.072,
+      "diesel": 2.141,
+      "metano": 2.067,
       "nome": "Rimini"
     },
     "RO": {
-      "benzina": 1.861,
+      "benzina": 1.858,
       "campioni": {
-        "benzina": 115,
-        "diesel": 114,
+        "benzina": 114,
+        "diesel": 113,
         "metano": 21
       },
-      "diesel": 2.133,
+      "diesel": 2.13,
       "metano": 2.103,
       "nome": "Rovigo"
     },
     "SA": {
-      "benzina": 1.88,
+      "benzina": 1.879,
       "campioni": {
         "benzina": 350,
         "diesel": 350,
-        "metano": 34
+        "metano": 35
       },
-      "diesel": 2.138,
-      "metano": 1.996,
+      "diesel": 2.135,
+      "metano": 1.987,
       "nome": "Salerno"
     },
     "SI": {
-      "benzina": 1.886,
+      "benzina": 1.884,
       "campioni": {
-        "benzina": 118,
-        "diesel": 118,
+        "benzina": 119,
+        "diesel": 119,
         "metano": 12
       },
-      "diesel": 2.146,
-      "metano": 2.096,
+      "diesel": 2.144,
+      "metano": 2.108,
       "nome": "Siena"
     },
     "SO": {
-      "benzina": 1.781,
+      "benzina": 1.782,
       "campioni": {
         "benzina": 60,
         "diesel": 52,
@@ -947,68 +947,68 @@
       "nome": "Sondrio"
     },
     "SP": {
-      "benzina": 1.869,
+      "benzina": 1.867,
       "campioni": {
         "benzina": 75,
         "diesel": 75,
         "metano": 5
       },
-      "diesel": 2.135,
-      "metano": 2.274,
+      "diesel": 2.133,
+      "metano": 2.258,
       "nome": "La Spezia"
     },
     "SR": {
-      "benzina": 1.882,
+      "benzina": 1.878,
       "campioni": {
         "benzina": 145,
         "diesel": 145,
         "metano": 3
       },
-      "diesel": 2.142,
+      "diesel": 2.137,
       "metano": null,
       "nome": "Siracusa"
     },
     "SS": {
-      "benzina": 1.889,
+      "benzina": 1.888,
       "campioni": {
         "benzina": 181,
         "diesel": 181,
         "metano": 0
       },
-      "diesel": 2.152,
+      "diesel": 2.149,
       "metano": null,
       "nome": "Sassari"
     },
     "SU": {
-      "benzina": 1.875,
+      "benzina": 1.874,
       "campioni": {
         "benzina": 135,
         "diesel": 135,
         "metano": 0
       },
-      "diesel": 2.144,
+      "diesel": 2.141,
       "metano": null,
       "nome": "Sud Sardegna"
     },
     "SV": {
-      "benzina": 1.877,
+      "benzina": 1.876,
       "campioni": {
         "benzina": 111,
         "diesel": 111,
         "metano": 3
       },
-      "diesel": 2.138,
+      "diesel": 2.136,
       "metano": null,
       "nome": "Savona"
     },
     "TA": {
-      "benzina": 1.881,
+      "benzina": 1.88,
       "campioni": {
         "benzina": 181,
         "diesel": 181,
         "metano": 11
       },
-      "diesel": 2.133,
+      "diesel": 2.129,
       "metano": 2.257,
       "nome": "Taranto"
     },
@@ -1019,172 +1019,172 @@
         "diesel": 139,
         "metano": 11
       },
-      "diesel": 2.147,
-      "metano": 2.072,
+      "diesel": 2.144,
+      "metano": 2.069,
       "nome": "Teramo"
     },
     "TN": {
-      "benzina": 1.874,
+      "benzina": 1.872,
       "campioni": {
         "benzina": 201,
         "diesel": 196,
         "metano": 10
       },
-      "diesel": 2.143,
+      "diesel": 2.138,
       "metano": 2.219,
       "nome": "Trento"
     },
     "TO": {
-      "benzina": 1.867,
+      "benzina": 1.866,
       "campioni": {
         "benzina": 657,
         "diesel": 655,
         "metano": 47
       },
-      "diesel": 2.138,
-      "metano": 2.105,
+      "diesel": 2.136,
+      "metano": 2.106,
       "nome": "Torino"
     },
     "TP": {
-      "benzina": 1.886,
+      "benzina": 1.884,
       "campioni": {
         "benzina": 179,
         "diesel": 179,
         "metano": 3
       },
-      "diesel": 2.153,
+      "diesel": 2.151,
       "metano": null,
       "nome": "Trapani"
     },
     "TR": {
-      "benzina": 1.883,
+      "benzina": 1.882,
       "campioni": {
         "benzina": 105,
         "diesel": 105,
         "metano": 10
       },
-      "diesel": 2.149,
+      "diesel": 2.147,
       "metano": 2.129,
       "nome": "Terni"
     },
     "TS": {
-      "benzina": 1.909,
+      "benzina": 1.908,
       "campioni": {
         "benzina": 33,
         "diesel": 33,
         "metano": 0
       },
-      "diesel": 2.187,
+      "diesel": 2.178,
       "metano": null,
       "nome": "Trieste"
     },
     "TV": {
-      "benzina": 1.861,
+      "benzina": 1.86,
       "campioni": {
         "benzina": 300,
         "diesel": 298,
         "metano": 24
       },
-      "diesel": 2.128,
-      "metano": 2.151,
+      "diesel": 2.124,
+      "metano": 2.147,
       "nome": "Treviso"
     },
     "UD": {
-      "benzina": 1.882,
+      "benzina": 1.879,
       "campioni": {
-        "benzina": 218,
-        "diesel": 220,
+        "benzina": 217,
+        "diesel": 219,
         "metano": 7
       },
-      "diesel": 2.148,
-      "metano": 2.295,
+      "diesel": 2.144,
+      "metano": 2.289,
       "nome": "Udine"
     },
     "VA": {
-      "benzina": 1.869,
+      "benzina": 1.868,
       "campioni": {
         "benzina": 229,
         "diesel": 229,
         "metano": 12
       },
-      "diesel": 2.134,
+      "diesel": 2.132,
       "metano": 2.07,
       "nome": "Varese"
     },
     "VB": {
-      "benzina": 1.891,
+      "benzina": 1.89,
       "campioni": {
         "benzina": 56,
         "diesel": 55,
         "metano": 3
       },
-      "diesel": 2.155,
+      "diesel": 2.153,
       "metano": null,
       "nome": "Verbano-Cusio-Ossola"
     },
     "VC": {
-      "benzina": 1.865,
+      "benzina": 1.861,
       "campioni": {
         "benzina": 83,
         "diesel": 87,
         "metano": 4
       },
-      "diesel": 2.136,
+      "diesel": 2.13,
       "metano": null,
       "nome": "Vercelli"
     },
     "VE": {
-      "benzina": 1.864,
+      "benzina": 1.863,
       "campioni": {
-        "benzina": 259,
-        "diesel": 256,
+        "benzina": 258,
+        "diesel": 255,
         "metano": 20
       },
-      "diesel": 2.129,
+      "diesel": 2.126,
       "metano": 2.099,
       "nome": "Venezia"
     },
     "VI": {
-      "benzina": 1.868,
+      "benzina": 1.867,
       "campioni": {
         "benzina": 299,
         "diesel": 298,
         "metano": 22
       },
-      "diesel": 2.136,
+      "diesel": 2.133,
       "metano": 2.244,
       "nome": "Vicenza"
     },
     "VR": {
-      "benzina": 1.868,
+      "benzina": 1.867,
       "campioni": {
         "benzina": 330,
         "diesel": 321,
         "metano": 41
       },
-      "diesel": 2.136,
+      "diesel": 2.133,
       "metano": 2.215,
       "nome": "Verona"
     },
     "VT": {
-      "benzina": 1.887,
+      "benzina": 1.885,
       "campioni": {
-        "benzina": 140,
-        "diesel": 140,
+        "benzina": 141,
+        "diesel": 141,
         "metano": 7
       },
-      "diesel": 2.148,
+      "diesel": 2.146,
       "metano": 2.188,
       "nome": "Viterbo"
     },
     "VV": {
-      "benzina": 1.882,
+      "benzina": 1.881,
       "campioni": {
         "benzina": 53,
         "diesel": 53,
         "metano": 1
       },
-      "diesel": 2.144,
+      "diesel": 2.139,
       "metano": null,
       "nome": "Vibo Valentia"
     }
