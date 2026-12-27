@@ -1,15 +1,15 @@
 {
-  "aggiornatoIl": "2026-12-26T13:36:38+00:00",
+  "aggiornatoIl": "2026-12-27T13:49:40+00:00",
   "benzina": 1.867,
   "campioni": {
-    "benzina": 20290,
-    "diesel": 20258,
+    "benzina": 20286,
+    "diesel": 20254,
     "metano": 1575
   },
-  "dataEstrazione": "2026-12-25",
+  "dataEstrazione": "2026-12-26",
   "diesel": 2.124,
   "fonte": "Osservatorio Prezzi Carburanti - MIMIT",
-  "metano": 2.144,
+  "metano": 2.143,
   "province": {
     "AG": {
       "benzina": 1.889,
@@ -184,7 +184,7 @@
         "metano": 10
       },
       "diesel": 2.111,
-      "metano": 2.112,
+      "metano": 2.092,
       "nome": "Brindisi"
     },
     "BS": {
@@ -256,8 +256,8 @@
     "CH": {
       "benzina": 1.88,
       "campioni": {
-        "benzina": 179,
-        "diesel": 183,
+        "benzina": 178,
+        "diesel": 182,
         "metano": 10
       },
       "diesel": 2.135,
@@ -309,7 +309,7 @@
       "nome": "Cremona"
     },
     "CS": {
-      "benzina": 1.876,
+      "benzina": 1.875,
       "campioni": {
         "benzina": 258,
         "diesel": 259,
@@ -320,7 +320,7 @@
       "nome": "Cosenza"
     },
     "CT": {
-      "benzina": 1.858,
+      "benzina": 1.857,
       "campioni": {
         "benzina": 360,
         "diesel": 362,
@@ -359,7 +359,7 @@
         "diesel": 158,
         "metano": 24
       },
-      "diesel": 2.125,
+      "diesel": 2.124,
       "metano": 2.105,
       "nome": "Forlì-Cesena"
     },
@@ -371,7 +371,7 @@
         "metano": 28
       },
       "diesel": 2.13,
-      "metano": 2.099,
+      "metano": 2.101,
       "nome": "Ferrara"
     },
     "FG": {
@@ -415,14 +415,14 @@
         "metano": 16
       },
       "diesel": 2.129,
-      "metano": 2.315,
+      "metano": 2.29,
       "nome": "Frosinone"
     },
     "GE": {
       "benzina": 1.866,
       "campioni": {
-        "benzina": 212,
-        "diesel": 212,
+        "benzina": 213,
+        "diesel": 213,
         "metano": 2
       },
       "diesel": 2.131,
@@ -529,10 +529,10 @@
       "nome": "Lodi"
     },
     "LT": {
-      "benzina": 1.868,
+      "benzina": 1.869,
       "campioni": {
-        "benzina": 239,
-        "diesel": 238,
+        "benzina": 240,
+        "diesel": 239,
         "metano": 17
       },
       "diesel": 2.129,
@@ -562,13 +562,13 @@
       "nome": "Monza e della Brianza"
     },
     "MC": {
-      "benzina": 1.868,
+      "benzina": 1.867,
       "campioni": {
         "benzina": 152,
         "diesel": 151,
         "metano": 29
       },
-      "diesel": 2.123,
+      "diesel": 2.122,
       "metano": 2.058,
       "nome": "Macerata"
     },
@@ -579,7 +579,7 @@
         "diesel": 196,
         "metano": 6
       },
-      "diesel": 2.143,
+      "diesel": 2.146,
       "metano": 2.094,
       "nome": "Messina"
     },
@@ -650,7 +650,7 @@
       "nome": "Napoli"
     },
     "NO": {
-      "benzina": 1.859,
+      "benzina": 1.86,
       "campioni": {
         "benzina": 137,
         "diesel": 136,
@@ -661,7 +661,7 @@
       "nome": "Novara"
     },
     "NU": {
-      "benzina": 1.899,
+      "benzina": 1.898,
       "campioni": {
         "benzina": 86,
         "diesel": 86,
@@ -683,13 +683,13 @@
       "nome": "Oristano"
     },
     "PA": {
-      "benzina": 1.865,
+      "benzina": 1.864,
       "campioni": {
         "benzina": 323,
         "diesel": 325,
         "metano": 12
       },
-      "diesel": 2.125,
+      "diesel": 2.124,
       "metano": 2.424,
       "nome": "Palermo"
     },
@@ -707,8 +707,8 @@
     "PD": {
       "benzina": 1.846,
       "campioni": {
-        "benzina": 325,
-        "diesel": 322,
+        "benzina": 324,
+        "diesel": 321,
         "metano": 40
       },
       "diesel": 2.112,
@@ -733,7 +733,7 @@
         "diesel": 299,
         "metano": 40
       },
-      "diesel": 2.131,
+      "diesel": 2.13,
       "metano": 2.158,
       "nome": "Perugia"
     },
@@ -773,8 +773,8 @@
     "PR": {
       "benzina": 1.878,
       "campioni": {
-        "benzina": 185,
-        "diesel": 185,
+        "benzina": 184,
+        "diesel": 184,
         "metano": 23
       },
       "diesel": 2.139,
@@ -784,8 +784,8 @@
     "PT": {
       "benzina": 1.868,
       "campioni": {
-        "benzina": 102,
-        "diesel": 102,
+        "benzina": 101,
+        "diesel": 101,
         "metano": 11
       },
       "diesel": 2.126,
@@ -821,7 +821,7 @@
         "diesel": 146,
         "metano": 13
       },
-      "diesel": 2.135,
+      "diesel": 2.134,
       "metano": 2.111,
       "nome": "Potenza"
     },
@@ -861,8 +861,8 @@
     "RG": {
       "benzina": 1.872,
       "campioni": {
-        "benzina": 150,
-        "diesel": 150,
+        "benzina": 149,
+        "diesel": 149,
         "metano": 7
       },
       "diesel": 2.128,
@@ -881,7 +881,7 @@
       "nome": "Rieti"
     },
     "RM": {
-      "benzina": 1.864,
+      "benzina": 1.865,
       "campioni": {
         "benzina": 1154,
         "diesel": 1150,
@@ -925,7 +925,7 @@
       "nome": "Salerno"
     },
     "SI": {
-      "benzina": 1.88,
+      "benzina": 1.879,
       "campioni": {
         "benzina": 119,
         "diesel": 119,
@@ -1037,8 +1037,8 @@
     "TO": {
       "benzina": 1.862,
       "campioni": {
-        "benzina": 656,
-        "diesel": 654,
+        "benzina": 655,
+        "diesel": 653,
         "metano": 47
       },
       "diesel": 2.129,
